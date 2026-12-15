@@ -1,2 +1,26 @@
 # Freedom Guard
-Android app for strict app blocking.
+
+An Android app prototype for blocking three distracting apps on your phone:
+
+- Google Play Store: `com.android.vending`
+- Google Chrome: `com.android.chrome`
+- Vivo Browser: `com.vivo.browser`
+
+## Build
+
+The GitHub Actions workflow in `.github/workflows/android.yml` builds a debug APK whenever code is pushed to `main`, and also supports manual runs.
+
+When a build succeeds, open the repository's **Actions** tab, open **Build Freedom Guard APK**, and download the `FreedomGuard-debug` artifact.
+
+## Activate
+
+1. Install the APK on the Android phone.
+2. Open Freedom Guard.
+3. Tap **Enable app blocking**.
+4. Enable **Freedom Guard app blocking** in Android Accessibility settings.
+
+## Important limitations
+
+This is an initial prototype, not tamper-proof parental-control software. Android requires the user to explicitly enable its Accessibility service. The service can be turned off again in system settings, and some Vivo software versions may use a different browser package name. The app currently sends the phone to the Home screen when one of the listed apps opens; it does not uninstall, disable, or password-protect those apps.
+
+A genuinely tamper-resistant setup requires device-owner/managed-device provisioning or a trusted administrator arrangement. Do not rely on this prototype as an unbreakable lock.
