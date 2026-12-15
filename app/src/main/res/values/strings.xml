@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Freedom Guard</string>
+    <string name="accessibility_description">Detects when a selected distracting app opens and returns to the Home screen.</string>
+</resources>
